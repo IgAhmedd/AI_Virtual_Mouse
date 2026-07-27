@@ -96,11 +96,6 @@ pip install numpy
 3. HandTrackingModule extracts finger positions.
 4. Finger gestures are recognized.
 5. PyAutoGUI controls the system mouse.
-
----
-
-## 📈 Future Improvements
-
 - Voice Commands
 - Multi-Hand Support
 - Gesture Customization
@@ -120,7 +115,23 @@ St. Mary's Group of Institutions, Hyderabad
 
 GitHub: https://github.com/IgAhmedd
 
+## Requirements.txt 
+  opencv-python
+  
+  mediapipe==0.10.14
+  
+  numpy
+  
+  pyautogui
+
 ---
+
+## Screenshots 
+<img width="1536" height="1024" alt="ChatGPT Image Jul 27, 2026, 03_40_40 PM" src="https://github.com/user-attachments/assets/e23b369a-7640-46cf-9b5b-1e00dcd703d6" />
+
+
+
+
 
 ## ⭐ If you like this project
 
